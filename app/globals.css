@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f5f5f5;
+  --foreground: #101010;
+  --page: #f5f5f5;
+  --surface: #ffffff;
+  --surface-hover: #f9fafb;
+  --nav: #252424;
+  --brand: #7CAE7A;
+  --secondary: #75B09C;
+  --ink: #111827;
+  --body-text: #374151;
+  --secondary-text: #4b5563;
+  --muted: #6b7280;
+  --muted-light: #9ca3af;
+  --divider: #e5e7eb;
+  --outline: #000000;
+  --tag-surface: #ecfdf5;
+  --tag-border: #a7f3d0;
+  --tag-icon: #059669;
+  --rating: #fbbf24;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-nav: var(--nav);
+  --color-brand: var(--brand);
+  --color-secondary: var(--secondary);
+  --color-ink: var(--ink);
+  --color-body-text: var(--body-text);
+  --color-secondary-text: var(--secondary-text);
+  --color-muted: var(--muted);
+  --color-muted-light: var(--muted-light);
+  --color-divider: var(--divider);
+  --color-outline: var(--outline);
+  --color-tag-surface: var(--tag-surface);
+  --color-tag-border: var(--tag-border);
+  --color-tag-icon: var(--tag-icon);
+  --color-rating: var(--rating);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--brand);
+  color: var(--surface);
 }
