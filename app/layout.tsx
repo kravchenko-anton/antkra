@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hire a React Native Developer | Anton Kravchenko",
+  title: "Hire a Software Engineer | Anton Kravchenko",
   description:
-    "Hire Anton Kravchenko for focused React Native help at $50/hour or as a full-time React Native developer across Expo, iOS, and Android.",
+    "Hire Anton Kravchenko for focused software engineering help at $50/hour or as a full-time software engineer to build and ship your product end to end.",
   icons: {
     icon: "/favicon.ico",
     apple: "/favicon.ico",

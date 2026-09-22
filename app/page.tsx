@@ -29,13 +29,32 @@ function TelegramIcon({ className }: { className?: string }) {
   );
 }
 
-const services = [
-  "React Native & Expo",
-  "Debugging",
-  "App architecture",
-  "Native integrations",
-  "Performance",
-  "Feature delivery",
+const technologyStack = [
+  {
+    name: "Mobile apps",
+    technologies: [
+      { name: "React Native", icon: "react" },
+    ],
+  },
+  {
+    name: "Core backend",
+    technologies: [
+      { name: "Java", icon: "java" },
+    ],
+  },
+  {
+    name: "High-load components",
+    technologies: [
+      { name: "C++", icon: "cplusplus" },
+    ],
+  },
+  {
+    name: "Web & landing pages",
+    technologies: [
+      { name: "React", icon: "react" },
+      { name: "Angular", icon: "angular" },
+    ],
+  },
 ];
 
 const plans = [
@@ -69,11 +88,11 @@ const plans = [
 ];
 
 const faqs = [
-  ["What's the difference between short and long term?", "Short term is flexible, focused React Native help billed by the hour via Telegram. Long term means bringing me into your team as a full-time React Native developer through LinkedIn."],
+  ["What's the difference between short and long term?", "Short term is flexible, focused software engineering help billed by the hour via Telegram. Long term means bringing me into your team as a full-time software engineer through LinkedIn."],
   ["How does short-term pricing work?", "The rate is $50 per hour. Send me the task and I will confirm the expected time before I start."],
   ["Can another developer hire you for help?", "Yes. Short-term help is for developers as well as founders and teams. Send me the issue and relevant context, and we will define the task before starting."],
   ["How do I start a short-term task?", "Message me on Telegram. Share the repository context, current behavior, and desired result. I will help narrow the scope and confirm what fits the session."],
-  ["What does long term look like?", "I join your team as a React Native developer and technology consultant, own delivery, work directly with customers and stakeholders, and contribute actively to company life. Start the conversation on LinkedIn."],
+  ["What does long term look like?", "I join your team as a software engineer and technology consultant, own delivery, work directly with customers and stakeholders, and contribute actively to company life. Start the conversation on LinkedIn."],
   ["Do I need a perfect brief?", "No. A clear problem is enough to start. Turning it into an actionable technical task is part of my process."],
   ["What's your time zone?", "I work from Central European Time and can sync with teams around the world."],
 ];
@@ -115,7 +134,7 @@ export default function Home() {
           className="mx-auto flex max-w-285 items-center justify-between rounded-[30px] bg-nav px-4 py-4 md:px-8 md:py-6"
         >
           <a className="flex items-center gap-2" href="#">
-            <span className="flex h-6 w-6 items-center justify-center rounded-md bg-brand text-sm font-black text-nav">A</span>
+            <span className="flex h-6 w-6 items-center justify-center rounded-md bg-brand text-sm font-black text-surface">A</span>
             <span className="text-base font-extrabold text-surface md:text-lg">Anton Kravchenko</span>
           </a>
           <div className="hidden items-center gap-4 lg:flex">
@@ -138,32 +157,39 @@ export default function Home() {
               width={48}
             />
             <p className="text-lg leading-tight text-body-text md:text-[32px]">
-              React Native developer for iOS &amp; Android — <span className="text-brand">Anton Kravchenko</span>
+              Software engineer — <span className="text-brand">Anton Kravchenko</span>
             </p>
           </div>
-          <h1 className="mb-6 max-w-5xl text-3xl font-extrabold uppercase leading-tight text-ink md:mb-8 md:text-7xl">
-            I build and ship React Native apps end to end.
+          <h1 className="mb-6 max-w-5xl text-[26px] font-extrabold uppercase leading-tight text-ink md:mb-8 md:text-[68px]">
+            I build and ship software end to end.
           </h1>
           <p className="mb-6 max-w-4xl text-base leading-relaxed text-body-text md:mb-8 md:text-xl">
-            Get focused help with an urgent technical task, or hire me full-time to own your mobile product from definition to release.
+            Get focused help with an urgent technical task, or hire me full-time to own your product from definition to release.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
             <div className="flex-1"><TelegramButton>Hire me short term</TelegramButton></div>
             <div className="flex-1"><LinkedInButton>Hire me long term</LinkedInButton></div>
           </div>
-          <div className="mt-10 md:mt-16">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-muted md:mb-6 md:text-base">
-              React Native expertise
-            </p>
-            <div className="flex flex-wrap gap-3 md:gap-4">
-              {services.map((service) => (
-                <div className="flex items-center gap-2 rounded-full border border-tag-border bg-tag-surface px-4 py-2 md:gap-3 md:px-6 md:py-3" key={service}>
-                  <Check className="h-4 w-4 shrink-0 text-tag-icon md:h-5 md:w-5" />
-                  <span className="text-sm font-medium text-ink md:text-lg">{service}</span>
+          <section aria-labelledby="technology-stack-heading" className="mt-10 md:mt-16">
+            <h2 className="mb-4 text-sm font-semibold uppercase tracking-widest text-muted md:text-base" id="technology-stack-heading">
+              Technology stack
+            </h2>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {technologyStack.map((area) => (
+                <div className="rounded-2xl border border-divider bg-surface p-4" key={area.name}>
+                  <h3 className="mb-2.5 text-base font-medium leading-snug text-secondary-text">{area.name}</h3>
+                  <ul aria-label={`${area.name} technologies`} className="flex flex-wrap gap-x-3 gap-y-2">
+                    {area.technologies.map((technology) => (
+                      <li className="flex items-center gap-2" key={technology.name}>
+                        <Image alt="" aria-hidden="true" className="h-6 w-6 shrink-0" height={24} src={`/tech/${technology.icon}.svg`} width={24} />
+                        <span className="text-lg font-medium leading-snug text-ink md:text-xl">{technology.name}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               ))}
             </div>
-          </div>
+          </section>
         </div>
       </section>
 
