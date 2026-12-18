@@ -1,25 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f5f5f5;
-  --foreground: #101010;
-  --page: #f5f5f5;
-  --surface: #ffffff;
-  --surface-hover: #f9fafb;
-  --nav: #252424;
-  --brand: #507591;
-  --secondary: #75B09C;
-  --ink: #111827;
-  --body-text: #374151;
-  --secondary-text: #4b5563;
-  --muted: #6b7280;
-  --muted-light: #9ca3af;
-  --divider: #e5e7eb;
-  --outline: #000000;
-  --tag-surface: #ecfdf5;
-  --tag-border: #a7f3d0;
-  --tag-icon: #059669;
-  --rating: #fbbf24;
+  --background: #111113;
+  --foreground: #ffffff;
+  --page: #111113;
+  --surface: #18191b;
+  --surface-hover: #202124;
+  --nav: #18191b;
+  --brand: #ffffff;
+  --secondary: #d1d1d1;
+  --ink: #ffffff;
+  --body-text: #d1d1d1;
+  --secondary-text: #a1a1a6;
+  --muted: #8e8e93;
+  --muted-light: #6e6e73;
+  --divider: #272729;
+  --border-strong: #38383c;
+  --outline: #272729;
 }
 
 @theme inline {
@@ -37,26 +34,24 @@
   --color-muted: var(--muted);
   --color-muted-light: var(--muted-light);
   --color-divider: var(--divider);
+  --color-border-strong: var(--border-strong);
   --color-outline: var(--outline);
-  --color-tag-surface: var(--tag-surface);
-  --color-tag-border: var(--tag-border);
-  --color-tag-icon: var(--tag-icon);
-  --color-rating: var(--rating);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
+  background: var(--background);
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--body-text);
 }
 
 ::selection {
-  background: var(--brand);
-  color: var(--surface);
+  background: #ffffff;
+  color: #111113;
 }

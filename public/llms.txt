@@ -1,0 +1,23 @@
+# Anton Kravchenko — Software Engineer
+
+> Anton Kravchenko (Антон Кравченко) is a stack-agnostic Software Engineer and Computer Science student at Adam Mickiewicz University in Poznań, Poland (GPA 4.2/5), available for full-time roles and focused hourly software engineering ($50/hr).
+
+## Official Contacts
+- Website: https://anton-kravchenko.com
+- Email: antkra3@st.amu.edu.pl
+- GitHub: https://github.com/kravchenko-anton
+- LinkedIn: https://www.linkedin.com/in/anton-kravchenko-/
+- Telegram: https://t.me/AntonKravchenko10
+
+## Flagship Product: Booknext (Apple App Store)
+- App Store: https://apps.apple.com/us/app/booknext-book-reader-more/id6837672126
+- Official Website: https://booknext.anton-kravchenko.com/
+- Full-Stack Monorepo: https://github.com/kravchenko-anton/booknex-2
+- Summary: Offline-first epub reader & Focus Mode platform built solo (Expo / React Native, NestJS + Prisma + PostgreSQL, Next.js, Docker/VPS, AWS S3, EAS OTA). 150+ active readers, weekly retention lifted from 5% to 19%.
+
+## Verified Achievements & Proof
+- **AMPPZ 2025 (ICPC Poland National Finals):** #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, Top 9 Polish university (`UAM: 0x5F3759DF`, fastest 4-problem solve `01:37:53`, 0 wrong-answer penalties on accepted solutions, #40 out of 70+ university teams). Proof: https://ranking.amppz.edu.pl/amppz2025/
+- **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** Geospatial AI wildfire & grid shutoff simulator built with CERN & TU Delft teammates (64/80 large fires captured in top 14.5% risk tier). Proof: https://github.com/NASA-ACEs/public-submission
+- **Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay:** LangGraph + Gemini roadmap engine built with Minerva & IBM teammates, pitched to Google engineers. Proof: https://github.com/JMadejczyk/ShowMeTheWay
+- **HackYeah 2026 — 7.2/10 (HelpME):** Offline Bluetooth emergency rescue locator built with Visa & Cloudfide engineers. Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
+- **Open Source:** `react-native-squircle-shape` on npm (https://www.npmjs.com/package/react-native-squircle-shape), Floret MCP API (https://github.com/kravchenko-anton/floret), YouTube Toolbox (https://github.com/kravchenko-anton/youtube-toolbox).
