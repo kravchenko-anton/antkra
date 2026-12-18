@@ -52,61 +52,42 @@ type ProofCard = {
 
 const proofCards: ProofCard[] = [
   {
-    event: "AMPPZ 2025 · ICPC Poland National Finals",
-    badge: "#1 UAM · Top 2 Poznań",
-    title: "Top 9 university in Poland in first semester of Computer Science",
-    description:
-      "Team UAM: 0x5F3759DF achieved the fastest 4-problem solve nationwide (01:37:53, zero wrong-answer penalties on accepted solutions, #40 out of 70+ Polish university teams), outranking Wrocław Tech, Gdańsk Tech, Łódź Tech, and Poznań Tech PUT 2/3.",
-    links: [
-      { label: "Official Ranking", href: amppzRankingUrl },
-      { label: "AMPPZ Post", href: amppzPostUrl },
-    ],
-  },
-  {
-    event: "NASA Space Apps Challenge 2026",
+    event: "NASA Space Apps 2026",
     badge: "5th Place · CERN & TU Delft",
-    title: "NASA-ACEs: Geospatial AI wildfire & grid shutoff simulator",
+    title: "NASA-ACEs: Wildfire & power-line risk simulator",
     description:
-      "Built with CERN and TU Delft teammates using NASA NISAR L-band SAR radar and LightGBM (top 14.5% risk tier captured 64 of 80 large fires vs 26 for standard FWI). Led frontend architecture and pitched live to 100+ judges.",
+      "Built with CERN and TU Delft teammates using NASA NISAR radar and LightGBM (64 of 80 large fires captured in the top 14.5% risk tier). Led the ArcGIS frontend and pitched live to 100+ judges.",
     image: "/projects/nasa-wildfire.jpg",
     imageAlt: "NASA-ACEs 3D wildfire spread and transmission-line risk simulation",
     links: [
       {
-        label: "GitHub Repository",
+        label: "GitHub",
         href: "https://github.com/NASA-ACEs/public-submission",
       },
     ],
   },
   {
-    event: "Google Student AI Hackathon 2026 · Warsaw",
-    badge: "Google Warsaw · Minerva & IBM",
-    title: "ShowMeTheWay: Live web-grounded AI roadmap engine",
+    event: "AMPPZ 2025 · Polish Collegiate Programming Contest",
+    badge: "#1 UAM · Top 2 Poznań",
+    title: "40th in Poland with team UAM: 0x5F3759DF",
     description:
-      "Resumable LangGraph + Google Gemini API pipeline that researches any field live and mutates DAG learning roadmaps. Built core AI workflow and pitched live before Google engineers.",
+      "Represented Adam Mickiewicz University — #1 UAM team and Top 2 in Poznań, solving 4 problems in 01:37:53 with zero penalties on accepted solutions.",
     links: [
-      { label: "GitHub", href: "https://github.com/JMadejczyk/ShowMeTheWay" },
-      {
-        label: "LinkedIn Proof",
-        href: "https://www.linkedin.com/feed/update/urn:li:activity:7505919884782993411/",
-      },
+      { label: "Ranking", href: amppzRankingUrl },
+      { label: "AMPPZ Post", href: amppzPostUrl },
     ],
   },
   {
-    event: "HackYeah 2026 & Open Source",
-    badge: "7.2/10 + Published on npm",
-    title: "HelpME (with Visa & Cloudfide) + react-native-squircle-shape",
+    event: "HackYeah 2026",
+    badge: "7.2 / 10 · Visa & Cloudfide",
+    title: "HelpME: Offline Bluetooth rescue locator",
     description:
-      "Built an offline Bluetooth emergency rescue locator (HelpME) alongside open-source native iOS/Android Fabric modules (react-native-squircle-shape on npm), MCP servers (Floret), and Cloudflare Workers tools (YouTube Toolbox).",
+      "Built with Visa and Cloudfide engineers so rescue teams can locate people without cellular coverage via Bluetooth scanning and an alert backend.",
     links: [
       {
-        label: "HelpME Proof",
+        label: "LinkedIn",
         href: "https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/",
       },
-      {
-        label: "Squircle (npm)",
-        href: "https://www.npmjs.com/package/react-native-squircle-shape",
-      },
-      { label: "All GitHub Repos", href: githubUrl },
     ],
   },
 ];
@@ -256,7 +237,7 @@ export default function Home() {
               Booknext
             </a>
             <a className="transition hover:text-ink" href="#proof">
-              Proof &amp; Awards
+              Highlights
             </a>
             <a className="transition hover:text-ink" href="#work-with-me">
               Work with me
@@ -332,7 +313,7 @@ export default function Home() {
             full-time to own your product from idea to release.
           </p>
 
-          {/* Verified proof pills */}
+          {/* Highlight pills */}
           <div className="mb-8 flex flex-wrap gap-2">
             <span className="rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-page">
               Booknext · Apple Store
@@ -344,7 +325,7 @@ export default function Home() {
               NASA Space Apps · 5th Place
             </span>
             <span className="rounded-full border border-divider bg-surface px-4 py-1.5 text-xs font-medium text-body-text">
-              Google AI Hackathon · Warsaw
+              Available in Poznań · Hybrid Warsaw / Wrocław · Remote
             </span>
           </div>
 
@@ -380,7 +361,7 @@ export default function Home() {
               ·
             </span>
             <a
-              className="text-body-text transition hover:text-ink"
+              className="whitespace-nowrap text-body-text transition hover:text-ink"
               href={githubUrl}
               rel="noopener noreferrer"
               target="_blank"
@@ -388,7 +369,7 @@ export default function Home() {
               GitHub ↗
             </a>
             <a
-              className="text-body-text transition hover:text-ink"
+              className="whitespace-nowrap text-body-text transition hover:text-ink"
               href={linkedinUrl}
               rel="noopener noreferrer"
               target="_blank"
@@ -396,15 +377,15 @@ export default function Home() {
               LinkedIn ↗
             </a>
             <a
-              className="text-body-text transition hover:text-ink"
+              className="whitespace-nowrap text-body-text transition hover:text-ink"
               href={telegramUrl}
               rel="noopener noreferrer"
               target="_blank"
             >
-              Telegram (@AntonKravchenko10) ↗
+              Telegram ↗
             </a>
             <a
-              className="text-body-text transition hover:text-ink"
+              className="whitespace-nowrap text-body-text transition hover:text-ink"
               href={siteUrl}
               rel="noopener noreferrer"
               target="_blank"
@@ -418,14 +399,9 @@ export default function Home() {
       {/* Flagship Product: Booknext */}
       <section className="py-10 md:py-14" id="booknext">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
-          <div className="mb-6">
-            <p className="text-xs font-semibold uppercase tracking-widest text-muted">
-              Flagship Shipped Product
-            </p>
-            <h2 className="mt-1 text-2xl font-bold text-ink md:text-4xl">
-              Booknext — Published on the Apple App Store
-            </h2>
-          </div>
+          <h2 className="mb-6 text-2xl font-bold text-ink md:text-4xl">
+            Booknext
+          </h2>
 
           <div className="grid gap-8 rounded-3xl border border-divider bg-surface p-6 md:p-8 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
             <div>
@@ -442,70 +418,46 @@ export default function Home() {
               </div>
 
               <p className="mt-4 text-base leading-relaxed text-body-text">
-                Solo-built offline-first mobile epub reader and Focus Mode
-                platform live on the Apple App Store. Includes curated
-                public-domain classics from Standard Ebooks, personal{" "}
+                Solo-built offline-first mobile epub reader &amp; Focus Mode app
+                live on the Apple App Store. Includes Standard Ebooks classics,
+                personal{" "}
                 <code className="rounded border border-divider bg-page px-1.5 py-0.5 text-sm text-ink">
                   .epub
                 </code>{" "}
-                import, 8 IDE-inspired themes, 5 fonts, and daily reading goal
+                import, 8 IDE-inspired themes, 5 fonts, and daily reading
                 streaks.
               </p>
 
-              <div className="mt-5 rounded-2xl border border-divider bg-page p-4 text-sm text-body-text">
-                <p className="text-xs font-semibold uppercase tracking-wider text-muted">
-                  Full-Stack Monorepo (booknex-2)
-                </p>
-                <ul className="mt-2.5 space-y-1.5">
-                  <li>
-                    <strong className="text-ink">Mobile:</strong> Expo &amp;
-                    React Native, offline epub cache, Apple/Google Sign-In, EAS
-                    Build &amp; OTA updates.
-                  </li>
-                  <li>
-                    <strong className="text-ink">Backend:</strong> NestJS,
-                    Prisma, PostgreSQL, OpenAPI, Docker on VPS, AWS S3, Sentry,
-                    PostHog &amp; Prometheus.
-                  </li>
-                  <li>
-                    <strong className="text-ink">Web:</strong> Next.js site at{" "}
-                    <a
-                      className="text-ink underline decoration-border-strong underline-offset-4 hover:decoration-ink"
-                      href={booknextSiteUrl}
-                      rel="noopener noreferrer"
-                      target="_blank"
-                    >
-                      booknext.anton-kravchenko.com
-                    </a>
-                    .
-                  </li>
-                </ul>
-              </div>
+              <p className="mt-4 text-xs leading-relaxed text-muted">
+                <strong className="font-medium text-body-text">Stack:</strong>{" "}
+                Expo · React Native · NestJS · Prisma · PostgreSQL · Next.js ·
+                Docker · AWS S3
+              </p>
 
               <div className="mt-6 flex flex-wrap gap-2.5">
                 <a
-                  className="inline-flex items-center rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-page transition hover:bg-body-text"
+                  className="inline-flex items-center whitespace-nowrap rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-page transition hover:bg-body-text"
                   href={booknextAppStoreUrl}
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Apple App Store ↗
+                  Apple Store ↗
                 </a>
                 <a
-                  className="inline-flex items-center rounded-full border border-divider bg-page px-4 py-2.5 text-sm font-medium text-ink transition hover:border-border-strong"
+                  className="inline-flex items-center whitespace-nowrap rounded-full border border-divider bg-page px-4 py-2.5 text-sm font-medium text-ink transition hover:border-border-strong"
                   href={booknextSiteUrl}
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  Official Website ↗
+                  Website ↗
                 </a>
                 <a
-                  className="inline-flex items-center rounded-full border border-divider bg-page px-4 py-2.5 text-sm font-medium text-body-text transition hover:border-border-strong hover:text-ink"
+                  className="inline-flex items-center whitespace-nowrap rounded-full border border-divider bg-page px-4 py-2.5 text-sm font-medium text-body-text transition hover:border-border-strong hover:text-ink"
                   href={booknextRepoUrl}
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  GitHub Monorepo ↗
+                  GitHub ↗
                 </a>
               </div>
             </div>
@@ -519,18 +471,17 @@ export default function Home() {
       <section className="py-10 md:py-14" id="proof">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
           <div className="mb-8">
-            <p className="text-xs font-semibold uppercase tracking-widest text-muted">
-              Verified Track Record
-            </p>
-            <h2 className="mt-1 text-2xl font-bold text-ink md:text-4xl">
-              Proof-backed engineering results
+            <h2 className="text-2xl font-bold text-ink md:text-4xl">
+              Highlights
             </h2>
           </div>
 
           <div className="grid gap-5 md:grid-cols-2">
-            {proofCards.map((card) => (
+            {proofCards.map((card, idx) => (
               <article
-                className="flex flex-col rounded-3xl border border-divider bg-surface p-6 transition hover:border-border-strong"
+                className={`flex flex-col rounded-3xl border border-divider bg-surface p-6 transition hover:border-border-strong ${
+                  idx === 0 ? "md:col-span-2" : ""
+                }`}
                 key={card.title}
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -549,7 +500,7 @@ export default function Home() {
                   <div className="mt-4 overflow-hidden rounded-2xl border border-divider">
                     <Image
                       alt={card.imageAlt ?? card.title}
-                      className="h-44 w-full object-cover"
+                      className="h-52 w-full object-cover"
                       height={740}
                       src={card.image}
                       unoptimized
@@ -558,12 +509,12 @@ export default function Home() {
                   </div>
                 )}
                 <div className="mt-auto flex flex-wrap gap-2 pt-5">
-                  {card.links.map((link, idx) => (
+                  {card.links.map((link, linkIdx) => (
                     <a
                       className={
-                        idx === 0
-                          ? "inline-flex items-center rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-page transition hover:bg-body-text"
-                          : "inline-flex items-center rounded-full border border-divider bg-page px-4 py-1.5 text-xs font-medium text-body-text transition hover:border-border-strong hover:text-ink"
+                        linkIdx === 0
+                          ? "inline-flex items-center whitespace-nowrap rounded-full bg-ink px-4 py-1.5 text-xs font-semibold text-page transition hover:bg-body-text"
+                          : "inline-flex items-center whitespace-nowrap rounded-full border border-divider bg-page px-4 py-1.5 text-xs font-medium text-body-text transition hover:border-border-strong hover:text-ink"
                       }
                       href={link.href}
                       key={link.href}
@@ -707,7 +658,8 @@ export default function Home() {
                 Anton Kravchenko
               </strong>
               <span className="text-xs text-muted">
-                Software Engineer · Computer Science @ AMU · Poznań, Poland
+                Software Engineer · Available in Poznań · Hybrid Warsaw /
+                Wrocław · Remote
               </span>
             </div>
           </a>
@@ -738,9 +690,6 @@ export default function Home() {
               target="_blank"
             >
               Telegram
-            </a>
-            <a className="hover:text-ink" href="/llms.txt">
-              llms.txt
             </a>
             <span>© {new Date().getFullYear()} Anton Kravchenko</span>
           </div>

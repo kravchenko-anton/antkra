@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Hire a Software Engineer | Anton Kravchenko",
   description:
-    "Hire Anton Kravchenko (Антон Кравченко) — Software Engineer & Computer Science student at Adam Mickiewicz University in Poznań. Creator of Booknext on the Apple App Store, AMPPZ 2025 #1 UAM / Top 2 Poznań finalist, and NASA Space Apps 5th Place winner.",
+    "Hire Anton Kravchenko (Антон Кравченко) — Software Engineer & Computer Science student at Adam Mickiewicz University in Poznań. Creator of Booknext on the Apple App Store, AMPPZ 2025 #1 UAM / Top 2 Poznań, and NASA Space Apps 5th Place.",
   keywords: [
     "Anton Kravchenko",
     "Антон Кравченко",

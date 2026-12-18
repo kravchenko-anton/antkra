@@ -10,32 +10,24 @@ const BOOKNEXT_SCREENS = [
   {
     id: "catalog",
     label: "Catalog",
-    title: "A world of reading right at your fingertips.",
-    caption: "Curated Standard Ebooks classics, weekly picks, and personal .epub library.",
     src: "/projects/booknext-appstore-1.png",
     alt: "Booknext Apple App Store screenshot showing curated book catalog",
   },
   {
     id: "focus",
-    label: "Focus Mode",
-    title: "Only focused minutes count.",
-    caption: "Distraction-free offline epub reader with Focus Mode pacing and session tracking.",
+    label: "Focus",
     src: "/projects/booknext-appstore-2.png",
     alt: "Booknext Apple App Store screenshot showing Focus Mode reader controls",
   },
   {
     id: "themes",
-    label: "Themes & Fonts",
-    title: "Customize the page like your favorite IDE.",
-    caption: "8 themes (Nord, Gruvbox, Dracula's Castle) and 5 fonts with full typography controls.",
+    label: "Themes",
     src: "/projects/booknext-appstore-3.png",
     alt: "Booknext Apple App Store screenshot showing Gruvbox theme and font settings",
   },
   {
     id: "stats",
-    label: "Reading Stats",
-    title: "Full reading stats in one place.",
-    caption: "Daily focus minute rings, weekly streaks, and all-time reading insights.",
+    label: "Stats",
     src: "/projects/booknext-appstore-4.png",
     alt: "Booknext Apple App Store screenshot showing daily reading goals and streaks",
   },
@@ -78,11 +70,13 @@ export function CopyEmailPill() {
 }
 
 export function BooknextInteractiveGallery() {
-  const [selected, setSelected] = useState<(typeof BOOKNEXT_SCREENS)[number]["id"]>("catalog");
-  const active = BOOKNEXT_SCREENS.find((s) => s.id === selected) ?? BOOKNEXT_SCREENS[0];
+  const [selected, setSelected] =
+    useState<(typeof BOOKNEXT_SCREENS)[number]["id"]>("catalog");
+  const active =
+    BOOKNEXT_SCREENS.find((s) => s.id === selected) ?? BOOKNEXT_SCREENS[0];
 
   return (
-    <div className="flex flex-col items-center rounded-2xl border border-divider bg-page p-5">
+    <div className="flex flex-col items-center">
       <div
         role="tablist"
         aria-label="Booknext Apple App Store screenshots"
@@ -98,10 +92,10 @@ export function BooknextInteractiveGallery() {
               type="button"
               aria-selected={isActive}
               onClick={() => setSelected(screen.id)}
-              className={`cursor-pointer rounded-full px-3 py-1 text-xs font-medium transition ${
+              className={`cursor-pointer rounded-full px-3.5 py-1 text-xs font-medium transition ${
                 isActive
                   ? "bg-ink text-page"
-                  : "border border-divider bg-surface text-body-text hover:border-border-strong hover:text-ink"
+                  : "border border-divider bg-page text-body-text hover:border-border-strong hover:text-ink"
               }`}
             >
               {screen.label}
@@ -110,7 +104,7 @@ export function BooknextInteractiveGallery() {
         })}
       </div>
 
-      <div className="w-[236px] overflow-hidden rounded-2xl border border-divider sm:w-[256px]">
+      <div className="w-[232px] overflow-hidden rounded-2xl border border-divider sm:w-[248px]">
         <Image
           key={active.id}
           src={active.src}
@@ -121,11 +115,6 @@ export function BooknextInteractiveGallery() {
           className="h-auto w-full object-cover"
         />
       </div>
-
-      <p className="mt-4 text-center text-sm font-medium text-ink">{active.title}</p>
-      <p className="mt-1 max-w-xs text-center text-xs leading-relaxed text-muted">
-        {active.caption}
-      </p>
     </div>
   );
 }
