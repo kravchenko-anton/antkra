@@ -61,6 +61,14 @@ const proofCards: ProofCard[] = [
     imageAlt: "NASA-ACEs 3D wildfire spread and transmission-line risk simulation",
     links: [
       {
+        label: "Live Demo",
+        href: "https://frontend-production-873d5e10.up.railway.app/",
+      },
+      {
+        label: "API Docs",
+        href: "https://backend-production-27695356.up.railway.app/docs",
+      },
+      {
         label: "GitHub",
         href: "https://github.com/NASA-ACEs/public-submission",
       },

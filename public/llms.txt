@@ -16,7 +16,6 @@
 - Summary: Offline-first epub reader & Focus Mode platform built solo (Expo / React Native, NestJS + Prisma + PostgreSQL, Next.js, Docker/VPS, AWS S3, EAS OTA). 150+ active readers, weekly retention lifted from 5% to 19%.
 
 ## Verified Achievements & Projects
-- **AMPPZ 2025 (Polish Collegiate Programming Contest):** #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, 40th in Poland (`UAM: 0x5F3759DF`, 4 problems solved in `01:37:53` with zero penalties on accepted solutions). Proof: https://ranking.amppz.edu.pl/amppz2025/
-- **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** AI wildfire & grid shutoff simulator built with CERN & TU Delft teammates (64/80 large fires captured in top 14.5% risk tier). Proof: https://github.com/NASA-ACEs/public-submission
-- **Google Student AI Hackathon 2026 (Warsaw) — ShowMeTheWay:** LangGraph + Gemini roadmap engine built with Minerva & IBM teammates, pitched to Google engineers. Proof: https://github.com/JMadejczyk/ShowMeTheWay
-- **HackYeah 2026 — 7.2/10 (HelpME):** Offline Bluetooth emergency rescue locator built with Visa & Cloudfide engineers. Proof: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
+- **NASA Space Apps Challenge 2026 — 5th Place (NASA-ACEs):** AI wildfire & grid shutoff simulator built with CERN & TU Delft teammates (64/80 large fires captured in top 14.5% risk tier). Live Demo: https://frontend-production-873d5e10.up.railway.app/ · API Docs: https://backend-production-27695356.up.railway.app/docs · GitHub: https://github.com/NASA-ACEs/public-submission
+- **AMPPZ 2025 (Polish Collegiate Programming Contest):** #1 team from Adam Mickiewicz University (UAM), Top 2 in Poznań, 40th in Poland (`UAM: 0x5F3759DF`, 4 problems solved in `01:37:53` with zero penalties on accepted solutions). Ranking: https://ranking.amppz.edu.pl/amppz2025/
+- **HackYeah 2026 — 7.2/10 (HelpME):** Offline Bluetooth emergency rescue locator built with Visa & Cloudfide engineers. LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7513007931051859968/
