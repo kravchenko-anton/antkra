@@ -297,7 +297,7 @@ export default function Home() {
                 >
                   Adam Mickiewicz University
                 </a>{" "}
-                (Poznań, Poland · GPA 4.2/5)
+                (Poznań, Poland)
               </p>
             </div>
           </div>

@@ -1,6 +1,6 @@
 # Anton Kravchenko — Software Engineer
 
-> Anton Kravchenko (Антон Кравченко) is a stack-agnostic Software Engineer and Computer Science student at Adam Mickiewicz University in Poznań, Poland (GPA 4.2/5), available for full-time roles and hourly engineering ($50/hr).
+> Anton Kravchenko (Антон Кравченко) is a stack-agnostic Software Engineer and Computer Science student at Adam Mickiewicz University in Poznań, Poland, available for full-time roles and hourly engineering ($50/hr).
 
 ## Official Contacts
 - Website: https://anton-kravchenko.com
